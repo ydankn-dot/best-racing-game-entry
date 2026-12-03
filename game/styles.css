@@ -1,0 +1,22 @@
+/* Emberline GP — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #10141d;
+  color: #f2ede2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { text-align: center; padding: 12px; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #10141d;
+}
+.help { margin: 10px 0 0; font-size: 14px; color: #8a90a0; }
